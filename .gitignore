@@ -1,0 +1,25 @@
+
+# React
+FRONTEND/node_modules/
+FRONTEND/dist/
+
+# Java / Maven
+BACKEND/target/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/application-local.properties
+
+# Database backups
+DATABASE-BACKUP/
+*.sql
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
